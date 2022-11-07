@@ -1,10 +1,10 @@
 ### Release Notes and Major Changes
 
-## Build System Redesign
+## Build System Redesign (Nov 3rd, 2022)
 
 Pull request #169 redesigned the build system and code organization to make kbmod pip installable.
 
-## Encoded Images on GPU (
+## Encoded Images on GPU (Oct 12th, 2022)
 
 Pull request #152 enabled the algorithm to compress images before sending them to the GPU in order to save GPU memory. The compression is enabled by two parameters: `encode_psi_bytes` and `encode_phi_bytes`.
 
